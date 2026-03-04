@@ -68,6 +68,7 @@ pages are worth your time as well.
 [Hiero tool](https://libgdx.com/wiki/tools/hiero) articles, both of which are useful when preparing `Skin` assets. 
 - [Official ninepatches article](https://libgdx.com/wiki/graphics/2d/ninepatches) might help you understand how to
 make skins that look well when resized.
+- [Raizensoft's 2026 Scene2d Article](https://raizensoft.com/tutorial/libgdx-scene2d-explained-complete-guide/) is a modern guide to libGDX *Scene2d* Architecture and its UI components.
 - [This article](https://rskupnik.github.io/libgdx-ui-overview) is an amazing introduction into LibGDX GUI tools.
 - [GamesFromScratch blog](http://www.gamefromscratch.com/post/2013/11/27/LibGDX-Tutorial-9-Scene2D-Part-1.aspx) includes
 a multi-part *Scene2D* tutorial.
